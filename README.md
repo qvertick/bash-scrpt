@@ -2,7 +2,7 @@
   <img src="https://bashlogo.com/img/logo/jpg/full_colored_light.jpg" alt="Bash Logo" width="400">
 </p>
 
-# bash-scrpt <3
+# bash-script 
 
 > **Finl. Repository**
 
