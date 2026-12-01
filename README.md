@@ -4,16 +4,16 @@
 
 # bash-scrpt <3
 
-> **Finl. Repository** — полезный?.
+> **Finl. Repository**
 
 ---
 
-## 🚀 О скрипте `finally_5.sh`
+## 🚀 About `finally_5.sh`
 
-Данный скрипт представляет собой интерактивную утилиту для управления правами доступа (`chmod`) и интеграции исполняемых файлов в систему.
+This script is an interactive utility for managing file permissions (`chmod`) and integrating executable files into the system.
 
-### ✨ Основной функционал:
-* **Умный поиск файлов:** Если файл не найден по точному совпадению, скрипт ищет похожие объекты без учёта регистра.
-* **Безопасное изменение прав:** Автоматически выставляет права `755` для файлов или рекурсивно для директорий.
-* **Интеграция в PATH:** Позволяет в один клик сделать созданный симлинк доступным из любой точки системы.
-* **Поддержка разных Shell:** Поддерживает автонастройку для **Fish** (`fish_add_path`), **Bash** и **Zsh**.
+### ✨ Key Features:
+* **Smart File Search:** If an exact file match isn't found, the script performs a case-insensitive search for similar items.
+* **Safe Permission Changes:** Automatically sets `755` permissions for individual files or recursively for directories.
+* **PATH Integration:** Makes the created symlink accessible from anywhere in the system with a single step.
+* **Multi-Shell Support:** Supports automatic configuration for **Fish** (`fish_add_path`), **Bash**, and **Zsh**.
