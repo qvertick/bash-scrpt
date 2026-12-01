@@ -139,4 +139,4 @@ if [[ "$ANSWER" =~ ^[Yy]$ ]]; then
 fi
 
 echo -e "${GREEN}[SUCCESS]${NC} Скрипт успешно выполнен и завершен."
-exit 1
+exit 0
