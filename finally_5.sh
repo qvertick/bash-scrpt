@@ -63,13 +63,18 @@ fi
 
 # Точка выполнения chmod (вызывается только если файл существует)
 if [ -f "$TARGET" ]; then
-    echo -e "${GREEN}[CHMOD]${NC} изменяю права для.. ${RED}$TARGET${NC}"
-    chmod 755 "$TARGET"
-    echo -e "${GREEN}[SUCCESS]${NC} Файл найден и права выставлены!"
+    echo -e "${GREEN}[CHMOD]${NC} Изменяю права для.. ${RED}$TARGET${NC}"
+    chmod u+x "$TARGET"
+    echo -e "${GREEN}[SUCCESS]${NC} Файл найден и право выполнения добавлено!"
+
 elif [ -d "$TARGET" ]; then
-    echo -e "${GREEN}[CHMOD]${NC} изменяю права для.. ${RED}$TARGET${NC}"
-    chmod -R 755 "$TARGET"
-    echo -e "${GREEN}[SUCCESS]${NC} Директория найдена и права выставлены!"
+    echo -e "${GREEN}[CHMOD]${NC} Изменяю права для.. ${RED}$TARGET${NC}"
+
+    # Директории получают права на вход и просмотр,
+    # исполняемые файлы сохраняют свой статус.
+    chmod -R u+rwX,go+rX,go-w "$TARGET"
+
+    echo -e "${GREEN}[SUCCESS]${NC} Директория найдена и права настроены!"
 fi
 
 echo ""
